@@ -1,3 +1,5 @@
+![objDetection project cover](assets/project-cover.svg)
+
 # objDetection
 
 An experimental computer vision and camera-systems project exploring USB capture, YOLOv8 inference, CPU/CUDA execution, and localized overlays. It also includes a standalone Linux USB Camera Diagnostic tool for inspecting advertised camera modes and estimating raw bandwidth.

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="960" height="260" role="img" aria-labelledby="title desc">
+  <title id="title">objDetection</title>
+  <desc id="desc">A camera viewfinder identifies two abstract objects with colored detection boxes.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#111c22"/>
+      <stop offset="1" stop-color="#29433d"/>
+    </linearGradient>
+    <linearGradient id="signal" gradientUnits="userSpaceOnUse" x1="0" y1="50" x2="348" y2="210">
+      <stop stop-color="#a5f397"/>
+      <stop offset="1" stop-color="#6fe0dc"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#6fe0dc" stroke-opacity=".11"/>
+    </pattern>
+  </defs>
+  <style>
+    .panel { fill: #111c22; fill-opacity: .8; stroke: #6fe0dc; stroke-opacity: .65; stroke-width: 1.5; }
+    .focus, .tint { fill: #a5f397; fill-opacity: .12; stroke: url(#signal); stroke-width: 2; }
+    .tint { stroke-width: 1.3; }
+    .accent, .fine, .subtle { fill: none; stroke-width: 2; }
+    .accent { stroke: url(#signal); }
+    .fine { stroke: #6fe0dc; stroke-opacity: .85; stroke-width: 1.6; }
+    .subtle { stroke: #6fe0dc; stroke-opacity: .35; stroke-width: 1.5; }
+    .dot { fill: #a5f397; }
+  </style>
+
+  <rect width="960" height="260" rx="22" fill="url(#background)"/>
+  <rect x="460" width="500" height="260" rx="22" fill="url(#grid)"/>
+  <rect x=".5" y=".5" width="959" height="259" rx="21.5" fill="none" stroke="#6fe0dc" stroke-opacity=".25"/>
+
+  <path d="M72 70h48" stroke="#a5f397" stroke-width="3" stroke-linecap="round"/>
+  <g id="typography" font-family="Segoe UI, system-ui, sans-serif">
+    <text fill="#f3f7ff" font-size="72" font-weight="700" letter-spacing="-1.6">
+      <tspan x="68" y="151">objDetection</tspan>
+    </text>
+    <text x="72" y="194" fill="#6fe0dc" font-size="16" font-weight="600" letter-spacing="1.8">PYTHON / OPENCV / YOLOV8</text>
+  </g>
+
+  <g id="illustration" transform="translate(552)" stroke-linecap="round" stroke-linejoin="round">
+    <rect class="panel" x="10" y="51" width="327" height="157" rx="14"/>
+    <path class="subtle" d="M10 75h327m-302 108h277M35 86v13m0-13h15m246 0h15v13M35 158v13h15m246 0h15v-13"/>
+    <path class="subtle" d="M53 163l44-41 35 24 41-34 27 19 38-24 52 48"/>
+    <circle class="dot" cx="28" cy="63" r="2.5"/>
+    <rect class="tint" x="82" y="106" width="81" height="58" rx="3"/>
+    <circle class="fine" cx="122" cy="134" r="14"/>
+    <rect class="accent" x="200" y="94" width="86" height="69" rx="3"/>
+    <path class="fine" d="m222 146 18-32 22 32z"/>
+    <path class="accent" d="M82 118v-12h12m57 58h12v-12m37-46V94h12m62 69h12v-12"/>
+    <path class="fine" d="M68 195h32m11 0h13m119 0h19m11 0h15"/>
+    <circle class="dot" cx="48" cy="195" r="3"/>
+  </g>
+</svg>
