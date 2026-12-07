@@ -33,8 +33,8 @@ def merge_legacy_sources(cache_data: dict, override_data: dict) -> dict:
 
 
 def main():
-    legacy_cache_file =    Path("/mnt//sda1//furkan//objectDetectionProject//labels//legacy_cache.json")
-    legacy_override_file = Path("/mnt//sda1//furkan//objectDetectionProject//labels//legacy_override.json")
+    legacy_cache_file = PROJECT_ROOT / "tools" / "translations[old]" / "label_cache.json"
+    legacy_override_file = PROJECT_ROOT / "tools" / "translations[old]" / "label_override.json"
 
     legacy_cache = load_json(legacy_cache_file)
     legacy_override = load_json(legacy_override_file)

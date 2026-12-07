@@ -1,2 +1,6 @@
+# Python dependencies only; configure native OpenCV separately (see README).
+# Ultralytics may install an OpenCV wheel; it does not reproduce the custom build.
 ultralytics
 numpy
+torch
+Pillow

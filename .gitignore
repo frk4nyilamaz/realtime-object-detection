@@ -4,3 +4,16 @@
 outputs/
 githu.txt
 .codex
+
+# Python bytecode and local environment configuration
+*.py[cod]
+.env
+.env.*
+
+# Optional local scrcpy distribution
+/tools/scrcpy/
+
+# Generated camera diagnostics; existing tracked examples remain tracked
+camera_diag_*_summary.csv
+camera_diag_*_modes.csv
+camera_diag_*_report.md

@@ -1,9 +1,15 @@
+import os
+import shutil
 from pathlib import Path
 
-PROJECT_ROOT = Path("/mnt/sda1/furkan/objectDetectionProject")
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 SNAPSHOT_DIR = PROJECT_ROOT / "outputs" / "snapshots"
 RECORDINGS_DIR = PROJECT_ROOT / "outputs" / "recordings"
-SCRCPY_BINARY_PATH = Path.home() / "tools" / "scrcpy" / "scrcpy-linux-x86_64-v3.3.4" / "scrcpy"
+SCRCPY_BINARY_PATH = Path(
+    os.environ.get("SCRCPY_BINARY_PATH")
+    or shutil.which("scrcpy")
+    or PROJECT_ROOT / "tools" / "scrcpy" / "scrcpy"
+).expanduser().resolve()
 
 MODEL_DIR = PROJECT_ROOT / "models"
 YOLOV8N_PATH = MODEL_DIR / "yolov8n.pt"
